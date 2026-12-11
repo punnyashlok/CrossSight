@@ -1,0 +1,6 @@
+{
+  "name": "CrossSight",
+  "description": "CrossSight — AI-Powered Proactive Road Safety Intelligence System for detecting vehicle, two-wheeler, and pedestrian near-miss risk indicators.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
